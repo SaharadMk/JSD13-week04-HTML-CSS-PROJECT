@@ -1,0 +1,121 @@
+/* 1. สไตล์พื้นฐาน (Base Styles) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    /* background-color: greenyellow; */
+    background:linear-gradient(90deg, #00008b, #00bfff, #00ffaa);
+    /* background-image: linear-gradient(to right bottom, #030092, #005ee1, #009aec, #00d0bf, #30ff81); */
+    color: #333;
+}
+
+/* ส่วนหัว (Header) */
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    /* flex-direction: column; */
+    justify-content:space-between;
+    align-items: center;
+    display: flex;
+
+}
+
+.about:hover{
+    color: #e74c3c;
+    cursor: pointer;
+}
+.contact:hover{
+    color: #e74c3c;
+    cursor: pointer;
+}
+
+.main{
+
+    
+}
+
+
+/* ส่วนเนื้อหาหลัก (Container) */
+.menu_item {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    
+}
+
+
+/* .divider {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+2. การใช้ Pseudo-class (:hover)
+.btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; เพิ่มความนุ่มนวลเวลาเปลี่ยนสี
+}
+
+เมื่อเอาเมาส์ไปชี้ที่ปุ่ม (Hover)
+.btn:hover {
+    background-color: #2980b9;
+} */
+
+/* เมื่อเอาเมาส์ไปชี้ที่หัวข้อ */
+h2:hover {
+    color: #e74c3c;
+    cursor: pointer;
+}
+
+
+
+/* 3. Responsive Web Design (Media Queries) */
+/* สำหรับหน้าจอที่มีความกว้างไม่เกิน 600px (เช่น สมาร์ตโฟน) */
+@media (max-width: 600px) {
+    header {
+        padding: 1rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem; /* ปรับขนาดตัวอักษรให้เล็กลง */
+    }
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .btn {
+        display: block; /* เปลี่ยนปุ่มให้ขยายเต็มความกว้าง */
+        text-align: center;
+    }
+}
+
+
+
+/* 5. Responsive Design (Media Queries) */
+@media (max-width: 767px) {
+    .image-box {
+        aspect-ratio: 1 / 1; /* บนมือถืออาจจะอยากได้รูปทรงจตุรัสมากขึ้น */
+    }
+
+    .banner-btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+
+    .overlay-content {
+        bottom: 5%; /* บนมือถือขยับปุ่มลงมาข้างล่างอีกนิด */
+    }
+}
